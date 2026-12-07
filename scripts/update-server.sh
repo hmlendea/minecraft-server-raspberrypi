@@ -52,7 +52,7 @@ else
     update_plugin 'ChestShop-3'                 'https://ci.minebench.de'                                   'ChestShop.jar'
     update_plugin 'ChestShopNotifier'           'https://ci.minebench.de'                                   '%pluginName%.jar'
     # TODO: ChestSort
-    # TODO: CommandHelper
+    # TODO: CommandHelper: https://apps.methodscript.com/builds/commandhelperjar
     update_plugin 'CoreProtect'                 'https://modrinth.com/plugin/coreprotect'                   '%pluginName%-CE-%pluginVersion%.jar'
     #update_plugin 'CoreProtect'                 'https://ci.froobworld.com'                                 '%pluginName%-%pluginVersion%.jar'
     update_plugin 'CustomCommands'              'https://modrinth.com/plugin/custom-commands'               '%pluginName%-%pluginVersion%.jar'
